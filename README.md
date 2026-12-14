@@ -62,7 +62,7 @@
   <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="125" height="75"/> </a> 
 </p>
 
-🌱 I am currently working on some personal projects with the **Python** and **Go** programming languages, I am developing my own personal videogame with GDScript using Godot, and I would also love to have more time to learn how to code on **Arduino** platforms and make my own projects with it!
+🌱 I am currently working on some personal projects with the **Python** and **Go** programming languages, I am developing my own personal videogame with **GDScript** using **Godot**, and I would also love to have more time to learn how to code on **Arduino** platforms and make my own projects with it!
 <p align="center">
   <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="100" height="75"/> </a>
   <a href="https://go.dev/" target="_blank" rel="noreferrer"> <img src="https://go.dev/blog/go-brand/Go-Logo/PNG/Go-Logo_Blue.png" alt="go" width="100" height="75"/> </a> 
