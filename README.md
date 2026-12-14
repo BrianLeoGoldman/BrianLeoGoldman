@@ -12,9 +12,10 @@
   <a href="https://instagram.com/leonel89011" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="leonel89011" height="60" width="60"/></a>
 </p>
  
-🧑‍💻 I have 4 years of experience as a backend developer, working with both **Java** and **Python** programming languages. I have studied other programming languages such as **JavaScript**, **C++**, **Haskell**, **SmallTalk** (with Pharo implementation) and **C#** at the university and on personal projects. I have been working with **Git** as a version control system for over 4 years.
+🧑‍💻 I have 6 years of experience as a backend developer, working with **Java**, **Go** and **Python** programming languages. I have studied other programming languages such as **JavaScript**, **C++**, **Haskell**, **SmallTalk** (with Pharo implementation) and **C#** at the university and on personal projects. I have been working with **Git** as a version control system for over 6 years.
 <p align="center">
    <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="100" height="75"/> </a>
+   <a href="https://go.dev/" target="_blank" rel="noreferrer"> <img src="https://go.dev/blog/go-brand/Go-Logo/PNG/Go-Logo_Blue.png" alt="go" width="100" height="75"/> </a> 
    <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="100" height="75"/> </a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="100" height="75"/> </a>
    <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="100" height="75"/> </a> 
@@ -40,7 +41,7 @@
   <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://logos-world.net/wp-content/uploads/2023/01/Unity-Symbol.png" alt="unity" width="125" height="75"/> </a> 
 </p>
 
-⚙️ I have worked with both SQL database engines (**MariaDB**, **MySQL**, **Oracle**, **PostgreSQL**) and with NoSQL database engines, mainly with the document-based database **MongoDB** and a little with the graph-based **Neo4j** and the in-memory **Redis**.
+⚙️ I have worked with both SQL database engines (**MariaDB**, **MySQL**, **Oracle**, **PostgreSQL**) and with NoSQL database engines, mainly with the document-based database **MongoDB** and also with the graph-based **Neo4j** and with **Redis**.
 <p align="center">
   <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.seidengroup.com/wp-content/uploads/2020/12/mariadb-logo.png" alt="mariadb" width="100" height="75"/> </a> 
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="100" height="75"/> </a> 
@@ -61,13 +62,10 @@
   <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="125" height="75"/> </a> 
 </p>
 
-🌱 I am currently learning the **Go** programming language and expanding my knowledge of **React.JS** (I really like this framework!), **Node.js** and **Firebase**. I am developing my own personal projects with **Python**, learning frameworks like **Django** and modules like pygame in the process. I am collaborating in the development of a videogame using Pixel Game Maker MV and I would also love to have more time to learn how to code on **Arduino** platforms and make my own projects with it!
+🌱 I am currently working on some personal projects with the **Python** programming language and developing my own personal videogame with GDScript using Godot, and I would also love to have more time to learn how to code on **Arduino** platforms and make my own projects with it!
 <p align="center">
-  <a href="https://go.dev/" target="_blank" rel="noreferrer"> <img src="https://go.dev/blog/go-brand/Go-Logo/PNG/Go-Logo_Blue.png" alt="go" width="100" height="75"/> </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="100" height="75"/> </a> 
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://cdn-icons-png.flaticon.com/512/919/919825.png" alt="nodejs" width="80" height="75"/> </a> 
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="100" height="75"/> </a> 
-  <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="100" height="75"/> </a>
+  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="100" height="75"/> </a>
+  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Godot_icon.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" alt="react" width="100" height="75"/> </a> 
   <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="80" height="75"/> </a>
 </p>
  
